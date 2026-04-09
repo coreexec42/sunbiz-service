@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sunbiz-service
+    env: node
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: API_KEY
+        value: sunbiz-cepmp-key-2024
+      - key: PORT
+        value: 10000
